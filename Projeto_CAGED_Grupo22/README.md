@@ -3,6 +3,8 @@
 ## Tema
 Agrupamento de municípios de Minas Gerais conforme padrões do mercado de trabalho formal utilizando dados do Novo CAGED.
 
+Apresentacao: https://youtu.be/-gLEOg93FgM
+
 ## Base
 Arquivo oficial: `3-tabelas_Dezembro de 2025.xlsx`  
 Aba utilizada: **Tabela 8.1 — Evolução mensal de estoque, admissões, desligamentos e saldo por município — série com ajustes**.
